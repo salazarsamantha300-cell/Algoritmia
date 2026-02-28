@@ -1,14 +1,16 @@
-cadena [30] nombre
-real nota1, nota2, nota3, promedio
+REAL a, b, aux
 inicio
-    escriba "nombre: "
-    lea nombre
-    escriba "nota1: "
-    lea nota1
-     escriba "nota2: "
-    lea nota2
-     escriba "nota3: "
-    lea nota3
-    promedio <- (nota1 + nota2 + nota3) / 3
-    escriba nombre, " su nota definitiva es: ", promedio
-fin 
+ESCRIBa "Ingrese el valor de a:"
+LEa a
+
+ESCRIBa"Ingrese el valor de b:"
+LEa b
+
+aux <- a
+a <- b
+b <- aux
+
+ESCRIBa "Nuevo valor de a: ", a
+ESCRIBa "Nuevo valor de b: ", b
+
+FIN
