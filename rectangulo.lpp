@@ -1,0 +1,17 @@
+Entero base, altura, area, perimetro
+
+inicio
+
+escriba "Ingrese la base del rectángulo:"
+lea base
+
+escriba "Ingrese la altura del rectángulo:"
+lea altura
+
+area <- base * altura
+perimetro <- 2 * (base + altura)
+
+escriba "El área del rectángulo es: ", area
+escriba "El perímetro del rectángulo es: ", perimetro
+
+fin

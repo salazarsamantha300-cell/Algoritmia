@@ -1,0 +1,19 @@
+
+REAL radio, area
+REAL PI
+inicio
+
+PI <- 3.1416
+
+ESCRIBa "Ingrese el radio del círculo:"
+LEa radio
+
+SI radio <= 0 ENTONCES
+ESCRIBa "Error: El radio debe ser mayor que cero."
+SINO
+
+area <- PI * radio * radio
+
+ESCRIBa "El área del círculo es: ", area
+fin si 
+FIN
